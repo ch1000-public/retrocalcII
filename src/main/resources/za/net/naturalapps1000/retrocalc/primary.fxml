@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.ColumnConstraints?>
+<?import javafx.scene.layout.GridPane?>
+<?import javafx.scene.layout.RowConstraints?>
+<?import javafx.scene.layout.StackPane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.text.Font?>
+
+<GridPane alignment="CENTER" hgap="0" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" vgap="0" style="-fx-background-color: #e7edeb;" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="za.net.naturalapps1000.retrocalc.PrimaryController">
+   <children>
+      <StackPane style="-fx-background-color: #afc4bd; -fx-padding: 21.3333; -fx-border-color: #5a5a5a; -fx-border-width: 3; -fx-border-radius: 16; -fx-background-radius: 16;" alignment="CENTER" GridPane.halignment="CENTER" GridPane.valignment="CENTER">
+         <!-- removed GridPane.margin to eliminate extra outer margin -->
+         <VBox alignment="CENTER" spacing="20.0">
+            <children>
+               <!-- Display Section -->
+               <GridPane alignment="CENTER" hgap="20.0" vgap="10.0">
+                  <children>
+                     <Label fx:id="displayLabel" wrapText="true" maxWidth="Infinity" prefHeight="128.0" GridPane.columnSpan="3" GridPane.rowIndex="0" />
+                     <VBox alignment="CENTER" spacing="5.0" GridPane.columnIndex="0" GridPane.rowIndex="1">
+                        <children>
+                           <Label text="Hours" />
+                           <Label fx:id="hoursLabel" alignment="CENTER" styleClass="time-segment" text="00" onMouseClicked="#handleSegmentClick" />
+                        </children>
+                     </VBox>
+                     <VBox alignment="CENTER" spacing="5.0" GridPane.columnIndex="1" GridPane.rowIndex="1">
+                        <children>
+                           <Label text="Minutes" />
+                           <Label fx:id="minutesLabel" alignment="CENTER" styleClass="time-segment" text="00" onMouseClicked="#handleSegmentClick" />
+                        </children>
+                     </VBox>
+                     <VBox alignment="CENTER" spacing="5.0" GridPane.columnIndex="2" GridPane.rowIndex="1">
+                        <children>
+                           <Label text="Seconds" />
+                           <Label fx:id="secondsLabel" alignment="CENTER" styleClass="time-segment" text="00" onMouseClicked="#handleSegmentClick" />
+                        </children>
+                     </VBox>
+                  </children>
+               </GridPane>
+
+               <!-- Keypad Section -->
+               <GridPane hgap="10.0" vgap="10.0" alignment="CENTER">
+                  <children>
+                     <Button mnemonicParsing="false" onAction="#handleDigitAction" text="7" GridPane.columnIndex="0" GridPane.rowIndex="0" />
+                     <Button mnemonicParsing="false" onAction="#handleDigitAction" text="8" GridPane.columnIndex="1" GridPane.rowIndex="0" />
+                     <Button mnemonicParsing="false" onAction="#handleDigitAction" text="9" GridPane.columnIndex="2" GridPane.rowIndex="0" />
+                     <Button mnemonicParsing="false" onAction="#handleClearAction" text="AC" style="-fx-background-color: #945d5d; -fx-text-fill: white; -fx-font-size: 20.0;" GridPane.columnIndex="3" GridPane.rowIndex="0" />
+                     <Button mnemonicParsing="false" onAction="#handleOperatorAction" text="+" GridPane.columnIndex="3" GridPane.rowIndex="2" />
+                     
+                     <Button mnemonicParsing="false" onAction="#handleDigitAction" text="4" GridPane.columnIndex="0" GridPane.rowIndex="1" />
+                     <Button mnemonicParsing="false" onAction="#handleDigitAction" text="5" GridPane.columnIndex="1" GridPane.rowIndex="1" />
+                     <Button mnemonicParsing="false" onAction="#handleDigitAction" text="6" GridPane.columnIndex="2" GridPane.rowIndex="1" />
+                     <Button mnemonicParsing="false" onAction="#handleOperatorAction" text="-" GridPane.columnIndex="3" GridPane.rowIndex="1" />
+                     
+                     <Button mnemonicParsing="false" onAction="#handleDigitAction" text="1" GridPane.columnIndex="0" GridPane.rowIndex="2" />
+                     <Button mnemonicParsing="false" onAction="#handleDigitAction" text="2" GridPane.columnIndex="1" GridPane.rowIndex="2" />
+                     <Button mnemonicParsing="false" onAction="#handleDigitAction" text="3" GridPane.columnIndex="2" GridPane.rowIndex="2" />
+                     
+                     <Button fx:id="backspaceButton" mnemonicParsing="false" onAction="#handleBackspaceAction" text="←" GridPane.columnIndex="2" GridPane.rowIndex="3"/>
+                     <Button mnemonicParsing="false" onAction="#handleDigitAction" text="0" GridPane.columnIndex="1" GridPane.rowIndex="3" />
+                     <Button mnemonicParsing="false" onAction="#handleEqualsAction" text="=" GridPane.columnIndex="3" GridPane.rowIndex="3" />
+                  </children>
+               </GridPane>
+            </children>
+         </VBox>
+      </StackPane>
+   </children>
+   <padding>
+      <Insets bottom="21.3333" left="21.3333" right="21.3333" top="21.3333" />
+   </padding>
+</GridPane>

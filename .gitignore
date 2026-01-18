@@ -1,0 +1,165 @@
+# Java & build
+*.class
+
+# Build directories
+/target/
+/out/
+/build/
+
+# Maven
+.mvn/
+dependency-reduced-pom.xml
+release.properties
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+
+# Java archives
+*.jar
+*.war
+*.ear
+
+# Logs
+*.log
+logs/
+hs_err_pid*
+
+# Runtime / temp
+*.tmp
+*.swp
+*~
+*.bak
+
+# IDEs and editors
+/.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+
+# Eclipse
+.project
+.classpath
+.settings/
+
+# NetBeans
+nbproject/private/
+nbbuild/
+nbdist/
+dist/
+
+# IntelliJ
+/out/
+workspace.xml
+usage.statistics.xml
+options/
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+ehthumbs.db
+
+# Sensitive / local config
+.env
+*.env
+secrets.properties
+credentials.properties
+*.jks
+*.keystore
+
+# Misc
+coverage/
+reports/
+node_modules/
+# Compiled class files
+*.class
+
+# Build directories
+/target/
+/out/
+/build/
+
+# Maven
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+dependency-reduced-pom.xml
+buildNumber.properties
+.mvn/wrapper/maven-wrapper.jar
+
+# Java archives
+*.jar
+*.war
+*.ear
+
+# IDEs
+/.idea/
+/*.iml
+*.ipr
+*.iws
+.vscode/
+/*.class
+
+# Eclipse
+.project
+.classpath
+.settings/
+
+# NetBeans
+nbproject/private/
+build/
+nbbuild/
+dist/
+nbdist/
+*.nb-gradle/
+
+# VS Code
+.vscode/
+
+# Logs and runtime
+*.log
+logs/
+hs_err_pid*
+replay_pid*
+
+# Environment files
+.env
+*.env
+
+# OS files
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Icon?
+
+# Temporary files
+*.tmp
+*.swp
+*~.nib
+
+# IntelliJ specific
+out/
+.idea/
+workspace.xml
+usage.statistics.xml
+options/
+
+# Gradle (if ever used)
+.gradle/
+build/
+
+# Misc
+coverage/
+reports/
+node_modules/
+
+# Keystore and sensitive files
+*.jks
+*.keystore
+secrets.properties
+credentials.properties

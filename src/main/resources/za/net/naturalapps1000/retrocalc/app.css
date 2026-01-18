@@ -1,0 +1,42 @@
+.root {
+    -fx-font-family: "Montserrat";
+}
+
+.button {
+    -fx-background-color: #65807b;
+    -fx-text-fill: white;
+    -fx-font-weight: 400;
+    -fx-font-size: 28px;
+    -fx-background-radius: 8;
+    -fx-border-radius: 8;
+    -fx-min-width: 64px;
+    -fx-min-height: 64px;
+    -fx-pref-width: 64px;
+    -fx-pref-height: 64px;
+    -fx-max-width: 64px;
+    -fx-max-height: 64px;
+}
+
+.time-segment {
+    -fx-border-color: lightgray;
+    -fx-background-color: #e7edeb;
+    -fx-padding: 8;
+    -fx-background-radius: 8;
+    -fx-border-radius: 8;
+    -fx-alignment: center;
+    -fx-min-width: 128px;
+    -fx-pref-width: 128px;
+    -fx-max-width: 128px;
+    -fx-min-height: 64px;
+    -fx-pref-height: 64px;
+    -fx-max-height: 64px;
+    -fx-font-size: 24px;
+    -fx-font-weight: bold;
+}
+
+#displayLabel {
+    -fx-background-color: #e7edeb;
+    -fx-background-radius: 4;
+    -fx-font-size: 24px;
+    -fx-alignment: center;
+}
