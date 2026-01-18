@@ -1,6 +1,6 @@
 # RetroCalc II
 
-This project is a time calculator. It adds and subtracts hours, minutes and seconds. There is a limit of 6 digits on all entered hours, minutes and seconds. The project has been implemented in JavaFX.
+This project is a time calculator. It adds and subtracts hours, minutes and seconds. There is a limit of 6 digits on all entered hours, minutes and seconds. The project has been implemented in JavaFX. An AI code generation tool was used with this project.
 
 ## How to Compile and Run
 

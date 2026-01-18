@@ -141,7 +141,11 @@ public class PrimaryController {
             lastEquation = String.join(" ", operandsAndOperators) + " = " + resultString;
             operandsAndOperators.clear();
             startNewInput = true;
-            segmentBuffers = new String[]{"00","00","00"};
+            
+            // Populate segment buffers with the result so it can be used for the next operation
+            int[] parts = parseHMS(resultString);
+            segmentBuffers = new String[]{String.valueOf(parts[0]), String.valueOf(parts[1]), String.valueOf(parts[2])};
+            
             selectedSegment = Segment.HOUR;
             refreshSegmentHighlight();
             updateCombinedDisplay();
